@@ -3,7 +3,7 @@ name: code-review
 description: "Review changes since a fixed point (commit, branch, tag, or merge-base) across three independent axes: Standards, Spec, and Defensive Gates (normal-path reliability). Runs available reviews in parallel sub-agents and reports each axis separately. Use when reviewing a branch, a PR, work-in-progress changes, or changes since a given ref."
 ---
 
-Three-axis review of the diff between `HEAD` and a fixed point the user supplies:
+Review changes since the fixed point the user supplies across three axes.
 
 - **Standards**: does the code conform to this repo's documented coding standards?
 - **Spec**: does the code faithfully implement the originating issue / spec?
@@ -17,9 +17,9 @@ Run the available axes as **independent parallel sub-agents** against the same p
 
 Whatever the user said is the fixed point (a commit SHA, branch name, tag, `main`, `HEAD~5`, etc.). If they didn't specify one, ask for it.
 
-Capture the diff command once: `git diff <fixed-point>...HEAD` (three-dot, so the comparison is against the merge-base). Also note the list of commits via `git log <fixed-point>..HEAD --oneline`.
+Capture the tracked changes with `git diff --merge-base <fixed-point>`. List untracked files with `git ls-files --others --exclude-standard` and include their contents in the review. List the commits with `git log <fixed-point>..HEAD --oneline`.
 
-Before going further, confirm the fixed point resolves (`git rev-parse <fixed-point>`) and the diff is non-empty. A bad ref or empty diff should fail here, not inside the review sub-agents.
+Confirm the fixed point resolves (`git rev-parse <fixed-point>`) before capturing the diff. Stop when both the tracked diff and the list of untracked files are empty.
 
 ### 2. Identify the spec source
 
@@ -70,19 +70,19 @@ Run the available sub-agent calls together in the foreground, each in a fresh co
 
 **Standards sub-agent prompt** should include:
 
-- The full diff command and commit list.
+- The tracked diff command, the untracked file list command, and the commit list. Review the contents of the listed files.
 - The list of standards-source files you found in step 3, **plus the smell baseline from step 3** pasted in full (the sub-agent has no other access to it).
 - The brief: "Report, per file/hunk where relevant, (a) every place the diff violates a documented standard: cite the standard (file + the rule); and (b) any baseline smell you spot: name it and quote the hunk. Distinguish hard violations from judgement calls: documented-standard breaches can be hard, but baseline smells are always judgement calls, and a documented repo standard overrides the baseline. Skip anything tooling enforces, except correctness or safety suppressions that bypass it. Under 400 words."
 
 **Spec sub-agent prompt** should include:
 
-- The diff command and commit list.
+- The tracked diff command, the untracked file list command, and the commit list. Review the contents of the listed files.
 - The path or fetched contents of the spec.
 - The brief: "Report: (a) requirements the spec asked for that are missing or partial; (b) behaviour in the diff that wasn't asked for (scope creep); (c) requirements that look implemented but where the implementation looks wrong. Quote the spec line for each finding. Under 400 words."
 
 **Defensive Gates sub-agent prompt** should include:
 
-- The same pinned diff command and commit list.
+- The tracked diff command, the untracked file list command, and the commit list. Review the contents of the listed files.
 - The resolved path to the installed `defensive-gate-review/SKILL.md`, with an instruction to read and apply it.
 - The relevant standards and spec sources already collected; identify any missing sources explicitly.
 - The brief: "Apply defensive-gate-review to this diff and the call paths needed to establish its effects. Review mechanisms introduced or materially affected by these changes. Follow the skill's causal-evidence, minimal-adjustment, and validation requirements. When a gate is explicitly required by the spec, distinguish implementation compliance from the reliability cost of that requirement. Report that cost as a contract/design concern where appropriate, preserving the concrete invariant. Keep substantiated findings separate from hypotheses and state any material coverage limits."

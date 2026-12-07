@@ -2,13 +2,13 @@
   "archify": {
     "repo": "https://github.com/tt-a1i/archify",
     "path": "archify",
-    "version": "2.16.0",
+    "version": "fb0725dfe2e5d9d43155c09e78d1cc6f4ab2ac0f",
     "modified": false
   },
   "ask-matt": {
     "repo": "https://github.com/mattpocock/skills",
     "path": "skills/engineering/ask-matt",
-    "version": "v1.3.2",
+    "version": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
     "modified": false
   },
   "benchmark-checklist": {
@@ -28,14 +28,14 @@
   "code-review": {
     "repo": "https://github.com/mattpocock/skills",
     "path": "skills/engineering/code-review",
-    "version": "v1.3.2",
+    "version": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
     "modified": true,
     "note": "新增 Defensive Gates 审查轴；Standards 轴补充注释与抑制注解基线检查"
   },
   "codebase-design": {
     "repo": "https://github.com/mattpocock/skills",
     "path": "skills/engineering/codebase-design",
-    "version": "v1.3.1",
+    "version": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
     "modified": false
   },
   "create-verification-skill": {
@@ -54,7 +54,7 @@
   "domain-modeling": {
     "repo": "https://github.com/mattpocock/skills",
     "path": "skills/engineering/domain-modeling",
-    "version": "v1.3.1",
+    "version": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
     "modified": false
   },
   "find-skills": {
@@ -78,7 +78,7 @@
   "grilling": {
     "repo": "https://github.com/mattpocock/skills",
     "path": "skills/productivity/grilling",
-    "version": "v1.3.2",
+    "version": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
     "modified": false
   },
   "gt": {
@@ -91,7 +91,7 @@
   "handoff": {
     "repo": "https://github.com/mattpocock/skills",
     "path": "skills/productivity/handoff",
-    "version": "v1.3.2",
+    "version": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
     "modified": false
   },
   "how": {
@@ -104,19 +104,19 @@
   "implement": {
     "repo": "https://github.com/mattpocock/skills",
     "path": "skills/engineering/implement",
-    "version": "v1.3.1",
+    "version": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
     "modified": false
   },
   "implement-spec": {
     "repo": "https://github.com/mattpocock/skills",
     "path": "skills/engineering/implement-spec",
-    "version": "v1.3.1",
+    "version": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
     "modified": false
   },
   "improve-codebase-architecture": {
     "repo": "https://github.com/mattpocock/skills",
     "path": "skills/engineering/improve-codebase-architecture",
-    "version": "v1.3.1",
+    "version": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
     "modified": false
   },
   "logo-design": {
@@ -162,7 +162,7 @@
   "prototype": {
     "repo": "https://github.com/mattpocock/skills",
     "path": "skills/engineering/prototype",
-    "version": "v1.3.1",
+    "version": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
     "modified": false
   },
   "reflect": {
@@ -175,19 +175,19 @@
   "research": {
     "repo": "https://github.com/mattpocock/skills",
     "path": "skills/engineering/research",
-    "version": "v1.3.1",
+    "version": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
     "modified": false
   },
   "retro": {
     "repo": "https://github.com/mattpocock/skills",
     "path": "skills/engineering/retro",
-    "version": "v1.3.1",
+    "version": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
     "modified": false
   },
   "setup-matt-pocock-skills": {
     "repo": "https://github.com/mattpocock/skills",
     "path": "skills/engineering/setup-matt-pocock-skills",
-    "version": "v1.3.1",
+    "version": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
     "modified": false
   },
   "sharpen": {
@@ -206,7 +206,7 @@
   "teach": {
     "repo": "https://github.com/mattpocock/skills",
     "path": "skills/productivity/teach",
-    "version": "v1.3.1",
+    "version": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
     "modified": false
   },
   "to-spec": {
@@ -218,7 +218,7 @@
   "to-tickets": {
     "repo": "https://github.com/mattpocock/skills",
     "path": "skills/engineering/to-tickets",
-    "version": "v1.3.1",
+    "version": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
     "modified": false
   },
   "unslop": {
@@ -238,7 +238,7 @@
   "wayfinder": {
     "repo": "https://github.com/mattpocock/skills",
     "path": "skills/engineering/wayfinder",
-    "version": "v1.3.1",
+    "version": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
     "modified": false
   },
   "why": {
@@ -251,7 +251,7 @@
   "wizard": {
     "repo": "https://github.com/mattpocock/skills",
     "path": "skills/engineering/wizard",
-    "version": "v1.3.1",
+    "version": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
     "modified": false
   },
   "writing-beats": {
