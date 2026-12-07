@@ -1,0 +1,6 @@
+interface:
+  display_name: Impeccable
+  short_description: Design and refine web and native app interfaces
+  default_prompt: Use Impeccable to redesign, critique, audit, or polish this frontend.
+policy:
+  allow_implicit_invocation: false

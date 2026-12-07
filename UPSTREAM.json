@@ -113,6 +113,13 @@
     "version": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
     "modified": false
   },
+  "impeccable": {
+    "repo": "https://github.com/pbakaus/impeccable",
+    "path": ".agents/skills/impeccable",
+    "version": "900b47e87d306230cf36efdabb8324bc9a5eb68a",
+    "modified": true,
+    "note": "设置为手动调用，附上游 LICENSE 和 NOTICE.md"
+  },
   "improve-codebase-architecture": {
     "repo": "https://github.com/mattpocock/skills",
     "path": "skills/engineering/improve-codebase-architecture",
